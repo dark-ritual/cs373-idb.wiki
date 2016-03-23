@@ -46,6 +46,17 @@
         $ .\docker.ps1
 7) Connect to your cluster and display information about it with `$ docker info` (Linux) or `$ docker.exe info` (Windows)
 
+### Installing Docker Compose
+1) Mac and Windows users simply must install [Docker Toolbox](https://www.docker.com/products/docker-toolbox)
+
+2) For Linux, install your OS's [Docker Engine](https://docs.docker.com/engine/installation/)
+
+3) Go to the [Docker Compose repo](https://github.com/docker/compose/releases) and perform the `curl` and `chmod` commands
+
+4) If you receive a "Permission denied" error, try running `sudo -i` first, and then `exit` after the two commands
+
+5) Test the installation with `docker-compose --version`
+
 ### Deploying to the Carina cluster
 ...
 
