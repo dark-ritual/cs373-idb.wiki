@@ -1,3 +1,3 @@
-Welcome to the Dark Ritual cs373-idb **Data: The Gathering** wiki!
+Welcome to wiki for Dark Ritual's CS373-IDB project: **Data: The Gathering**!
 
 Navigation is to the right -->
