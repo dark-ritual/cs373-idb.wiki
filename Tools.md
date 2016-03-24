@@ -1,12 +1,12 @@
 # Tools
 <ul>
-<li><a href="#anchor">Front End Tools</a></li>
-<li><a href="#anchor">Back End Tools</a></li>
+<li><a href="#front">Front End Tools</a></li>
+<li><a href="#back">Back End Tools</a></li>
 </ul>
 
 ***
 
-## <a name="anchor">Front End Tools</a>
+## <a name="front">Front End Tools</a>
 
 The front end of our application was designed with the goal of creating an interactive and dynamic website that provides a consistent user experience across browsers, platforms, and devices. To accomplish this goal, we utilized the following tools in the development of our application.
 
@@ -36,7 +36,7 @@ Full documentation, including how to get started with AngularJS, can be found at
 
 ***
 
-## <a name="anchor">Back End Tools</a>
+## <a name="back">Back End Tools</a>
 
 <ul>
 <li><a href="#anchor">SQLAlchemy</a></li>
