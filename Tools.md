@@ -31,12 +31,6 @@ Our application utilizes AngularJS controllers and document object model to pres
 <br><br>
 Full documentation, including how to get started with AngularJS, can be found at <a href="https://angularjs.org/">https://angularjs.org/</a>
 <br>
-###<a name="anchor">jQuery</a>
-jQuery is the most popular an open-source JavaScript library in use today. The simple cross-platform design allows for client-side scripting of HTML and the creation of dynamic web applications.
-<br><br>
-Our application utilizes jQuery as it is a required dependency of both Bootstrap and AngularJS. 
-<br><br>
-Full documentation for jQuery can be found at <a href="https://jquery.com/">https://jquery.com/</a>
 
 ###<a name="anchor">JavaScript</a>
 JavaScript is a high-level, dynamic, untyped, and interpreted programming language. Alongside HTML and CSS, JavaScript is one of the essential tools for creating a website and is supported by all modern browsers. 
