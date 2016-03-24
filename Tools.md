@@ -1,4 +1,12 @@
-## Front End Tools
+# Tools
+<ul>
+<li><a href="#anchor">Front End Tools</a></li>
+<li><a href="#anchor">Back End Tools</a></li>
+</ul>
+
+***
+
+## <a name="anchor">Front End Tools</a>
 
 The front end of our application was designed with the goal of creating an interactive and dynamic website that provides a consistent user experience across browsers, platforms, and devices. To accomplish this goal, we utilized the following tools in the development of our application.
 
@@ -20,7 +28,9 @@ Full documentation, including how to get started with Bootstrap, can be found at
 ###<a name="anchor">jQuery</a>
 ###<a name="anchor">JavaScript</a>
 
-## Back End Tools
+***
+
+## <a name="anchor">Back End Tools</a>
 
 <ul>
 <li><a href="#anchor">SQLAlchemy</a></li>
@@ -28,13 +38,6 @@ Full documentation, including how to get started with Bootstrap, can be found at
 <li><a href="#anchor">Flask</a></li>
 <li><a href="#anchor">Python</a></li>
 </ul>
-
-
-
-
-
-
-
 
 
 ###<a name="anchor">SQLAlchemy</a>
