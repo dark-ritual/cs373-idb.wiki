@@ -1,4 +1,4 @@
-### Data: The Gathering
+# Data: The Gathering
 
 **By Dark Ritual:**
 * Javier De La Garza
