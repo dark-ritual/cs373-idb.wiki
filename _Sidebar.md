@@ -3,4 +3,3 @@
 ##### [Design](Design)
 ##### [Tools](Tools)
 ##### [Hosting](Hosting)
-##### [Other](Other)
