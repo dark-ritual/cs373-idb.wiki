@@ -9,15 +9,11 @@ The front end of our application was designed with the goal of creating an inter
 <li><a href="#anchor">JavaScript</a></li>
 </ul>
 
-
-
-
-
-
-
-
-
 ###<a name="anchor">Bootstrap</a>
+Bootstrap was originally created by Twitter in 2010 and has quickly become one of the most popular open-source frameworks for easily developing responsive, mobile first projects. Bootstrap includes HTML and CSS based design templates as well as optional JavaScript plugins.
+Along with using Bootstrap's grid system to make our application layout aesthetically pleasing, our application also utilizes Bootstrap for cross-browser, cross-platform, and cross-device compatibility.
+Full documentation, including how to get started with Bootstrap, can be found at <a href="http://getbootstrap.com/">http://getbootstrap.com/</a>
+
 ###<a name="anchor">AngularJS</a>
 ###<a name="anchor">jQuery</a>
 ###<a name="anchor">JavaScript</a>
