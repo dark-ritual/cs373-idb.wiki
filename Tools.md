@@ -9,6 +9,14 @@ The front end of our application was designed with the goal of creating an inter
 <li><a href="#anchor">JavaScript</a></li>
 </ul>
 
+
+
+
+
+
+
+
+
 ###<a name="anchor">Bootstrap</a>
 ###<a name="anchor">AngularJS</a>
 ###<a name="anchor">jQuery</a>
@@ -22,6 +30,13 @@ The front end of our application was designed with the goal of creating an inter
 <li><a href="#anchor">Flask</a></li>
 <li><a href="#anchor">Python</a></li>
 </ul>
+
+
+
+
+
+
+
 
 
 ###<a name="anchor">SQLAlchemy</a>
