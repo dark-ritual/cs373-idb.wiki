@@ -25,6 +25,12 @@ Along with using Bootstrap's grid system to make our application layout aestheti
 Full documentation, including how to get started with Bootstrap, can be found at <a href="http://getbootstrap.com/">http://getbootstrap.com/</a>
 
 ###<a name="anchor">AngularJS</a>
+AngularJS is an open-source web application framework maintained by Google. This framework addresses the many challenges encountered when developing single-page applications by providing architectures such as client-side model-view-controller and model-view-viewmodel.
+<br>
+Our application utilizes AngularJS controllers and document object model to present dynamic content through two-way data-binding and the automatic synchronization of models and views.
+<br>
+Full documentation, including how to get started with AngularJS, can be found at <a href="https://angularjs.org/">https://angularjs.org/</a>
+<br>
 ###<a name="anchor">jQuery</a>
 ###<a name="anchor">JavaScript</a>
 
