@@ -1,6 +1,6 @@
 ## Front End Tools
 
-The front end of our application was designed with the goal of creating an interactive and dynamic website that provides a consistent user experience across browsers, platforms, and devices. To accomplish this goal utilized the following tools in the development of our application.
+The front end of our application was designed with the goal of creating an interactive and dynamic website that provides a consistent user experience across browsers, platforms, and devices. To accomplish this goal, we utilized the following tools in the development of our application.
 
 <ul>
 <li>Bootstrap</li>
