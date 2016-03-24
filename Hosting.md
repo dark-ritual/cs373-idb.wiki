@@ -1,4 +1,4 @@
-### Creating a Carina cluster
+# Creating a Carina cluster
 1) Sign up for Carina https://app.getcarina.com/app/signup
 
 2) Log in
@@ -10,7 +10,7 @@
 5) Wait for cluster to reach **Active** status
 
 
-### Connecting to the Carina cluster
+# Connecting to the Carina cluster
 1) On the Carina Control Panel, click the Get Access button associated with your cluster and click **Download File**
 
 2) Save the zip file to a location on your computer (Example: `.../Downloads/`)
@@ -43,7 +43,7 @@
         $ .\docker.ps1
 7) Connect to your cluster and display information about it with `$ docker info` (Linux) or `$ docker.exe info` (Windows)
 
-### Installing Docker Compose
+# Installing Docker Compose
 1) Mac and Windows users simply must install [Docker Toolbox](https://www.docker.com/products/docker-toolbox)
 
 2) For Linux, install your OS's [Docker Engine](https://docs.docker.com/engine/installation/)
@@ -54,5 +54,5 @@
 
 5) Test the installation with `docker-compose --version`
 
-### Deploying to the Carina cluster
+# Deploying to the Carina cluster
 ...
