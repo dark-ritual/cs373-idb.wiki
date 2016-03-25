@@ -51,7 +51,8 @@ Full documentation, including how to get started with JavaScript, can be found a
 SQLAlchemy is a Python SQL toolkit and Object Relational Mapper. This toolkit is essential for Python webapps that require SQL database integreation and management.
 <br><br>
 We use SQLAlchemy to create, manage and modify our SQL database
- that contains the relational data for our Cards, Artists, Sets, and Card Editions.
+ that contains the relational data for our Cards, Artists, Sets, and Card Editions. Our models are currently organized as:
+![UML Diagram](https://github.com/dark-ritual/cs373-idb/raw/master/UML.pdf)
  <br><br>
 Full documentation, including how to get started with SQLAlchemy, can be found at <a href="http://www.sqlalchemy.org/">http://www.sqlalchemy.org/</a>
 <br>
