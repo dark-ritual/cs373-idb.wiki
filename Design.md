@@ -1,3 +1,5 @@
+The API is designed to produce JSON format data sets revolving around a general card, a specific edition of that card, a set of card editions (such as the "Stronghold" or "Tempest" sets), or an artist. A single card may have several editions across sets, and sometimes even within a single set. Each artist is for a specific edition of one or more cards, but it is conceivable that an artist could have created art for multiple editions of a single card.
+
 FORMAT: 1A
 HOST: http://api.darkritual.cards/
 
