@@ -1,7 +1,17 @@
-#Carina and Docker
+
+###Topics
+<ul>
+<li><a href="#About">About Carina and Docker</a></li>
+<li><a href="#Create">Creating a Carina cluster</a></li>
+<li><a href="#Connect">Connecting to the Carina cluster</a></li>
+<li><a href="#Install">Installing Docker Compose</a></li>
+<li><a href="#Deploy">Deploying to the Carina cluster</a></li>
+</ul>
+
+###<a name="About">About Carina and Docker</a>
 Carina is a Rackspace service that is currently in open beta. Carina is a container runtime environment that offers performance, container-native tools, and portability. It is in certain ways similar to a traditional virtualization environment, but instead of virtualizing a whole system it simply runs processes in a sterile environment without them knowing that they aren't being run in a normal fashion. It is built on the open source Docker-Swarm project. Docker, in essence, utilizes features of the Linux kernel to achieve its light-weight version of virtualization.
 
-## Creating a Carina cluster
+####<a name="Create">Creating a Carina cluster</a>
 1) Sign up for Carina https://app.getcarina.com/app/signup
 
 2) Log in
@@ -13,7 +23,7 @@ Carina is a Rackspace service that is currently in open beta. Carina is a contai
 5) Wait for cluster to reach **Active** status
 
 
-## Connecting to the Carina cluster
+####<a name="Connect">Connecting to the Carina cluster</a>
 1) On the Carina Control Panel, click the Get Access button associated with your cluster and click **Download File**
 
 2) Save the zip file to a location on your computer (Example: `.../Downloads/`)
@@ -46,7 +56,7 @@ Carina is a Rackspace service that is currently in open beta. Carina is a contai
         $ .\docker.ps1
 7) Connect to your cluster and display information about it with `$ docker info` (Linux) or `$ docker.exe info` (Windows)
 
-## Installing Docker Compose
+####<a name="Install"> Installing Docker Compose</a>
 1) Mac and Windows users simply must install [Docker Toolbox](https://www.docker.com/products/docker-toolbox)
 
 2) For Linux, install your OS's [Docker Engine](https://docs.docker.com/engine/installation/)
@@ -57,5 +67,6 @@ Carina is a Rackspace service that is currently in open beta. Carina is a contai
 
 5) Test the installation with `docker-compose --version`
 
-## Deploying to the Carina cluster
-...
+####<a name="Deploy">Deploying to the Carina cluster</a>
+1) Go to the directory that contains the application files.
+
