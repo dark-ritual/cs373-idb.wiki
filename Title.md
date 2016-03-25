@@ -19,7 +19,7 @@
 
 * **Shanell Smith**
 
-    Productivity princess
+    Hi! I'm Shanell Smith. Some call me Smitty, others don't. Call me whatever you want. I'm currently pursuing a Computer Science Degree and I worked on the Bootstrap, Carina deployment, and the webhosting stuff. I also work at UT as part-time at the Library Informational Services. I love cats and I can code for hours as long as I have an infinite influx of coffee, but it works best at night. 
 
 * **Stephanie Wilbur**
 
