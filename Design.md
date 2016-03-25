@@ -1,10 +1,11 @@
+FORMAT: 1A
 HOST: http://api.darkritual.cards/
 
 ### Data: The Gathering API
 
 Data: The Gathering is a simple API allowing players to view cards, sets, and artists.
 
-#### Card Collection [/cards]
+#### All Editions of All Cards [/cards]
 
 ##### List All cards [GET]
 
@@ -15,7 +16,6 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
                 "name": "Dark Ritual",
                 "id": "dark-ritual",
                 "url": "https://api.deckbrew.com/mtg/cards/dark-ritual",
-                "store_url": "http://store.tcgplayer.com/magic/product/show?partner=DECKBREW\u0026ProductName=dark-ritual",
                 "types": [
                     "instant"
                 ],
@@ -32,18 +32,14 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
                 },
                 "editions": [
                     {
+                        "multiverse_id": 1149,
+                        "number": "",
                         "set": "Revised Edition",
                         "set_id": "3ED",
                         "rarity": "common",
                         "artist": "Sandra Everingham",
                         "artist_id": "sandra-everingham",
-                        "multiverse_id": 1149,
-                        "number": "",
-                        "layout": "normal",
-                        "url": "https://api.deckbrew.com/mtg/cards?multiverseid=1149",
-                        "image_url": "https://image.deckbrew.com/mtg/multiverseid/1149.jpg",
-                        "set_url": "https://api.deckbrew.com/mtg/sets/3ED",
-                        "store_url": "http://store.tcgplayer.com/magic/revised-edition/dark-ritual?partner=DECKBREW"
+                        "layout": "normal"
                     },
                     ...
                 ]
@@ -51,17 +47,15 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ...
         ]
 
-#### Card [/cards/{id}]
+#### All Editions of a Card [/cards/{id}]
 
-##### List ONE card [GET]
+##### List ONE card by id [GET]
 
 + Response 200 (application/json)
 
         {
             "name": "Dark Ritual",
             "id": "dark-ritual",
-            "url": "https://api.deckbrew.com/mtg/cards/dark-ritual",
-            "store_url": "http://store.tcgplayer.com/magic/product/show?partner=DECKBREW\u0026ProductName=dark-ritual",
             "types": [
                 "instant"
             ],
@@ -78,24 +72,40 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             },
             "editions": [
                 {
+                    "multiverse_id": 1149,
+                    "number": "",
                     "set": "Revised Edition",
                     "set_id": "3ED",
                     "rarity": "common",
                     "artist": "Sandra Everingham",
                     "artist_id": "sandra-everingham",
-                    "multiverse_id": 1149,
-                    "number": "",
-                    "layout": "normal",
-                    "url": "https://api.deckbrew.com/mtg/cards?multiverseid=1149",
-                    "image_url": "https://image.deckbrew.com/mtg/multiverseid/1149.jpg",
-                    "set_url": "https://api.deckbrew.com/mtg/sets/3ED",
-                    "store_url": "http://store.tcgplayer.com/magic/revised-edition/dark-ritual?partner=DECKBREW"
+                    "layout": "normal"
                 },
                 ...
             ]
         }
+        
+#### Specific Edition of a Card [/editions/{multiverseid}]
 
-#### Set Collection [/sets]
+##### List ONE card edition by multiverse_id [GET]
+
++ Response 200 (application/json)
+
+        {
+            "name": "Dark Ritual",
+            "id": "dark-ritual",
+            "multiverse_id": 1149,
+            "number": "",
+            "set": "Revised Edition",
+            "set_id": "3ED",
+            "rarity": "common",
+            "artist": "Sandra Everingham",
+            "artist_id": "sandra-everingham",
+            "layout": "normal"
+        }
+            
+
+#### All sets [/sets]
 
 ##### List ALL sets [GET]
 
@@ -104,39 +114,34 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
         [
             {
                 "set": "Revised Edition",
-                "set_id": "3ED",
-                "editions": [
-                    {
-                        "name": "Dark Ritual",
-                        "id": "dark-ritual",
-                        "multiverse_id": 1149
-                    },
-                    ...
-                ]
+                "set_id": "3ED"
             },
             ...
         ]
 
-#### Set [/sets/{set_id}]
+#### All card editions in a set [/sets/{set_id}]
 
-##### List ALL sets [GET]
+##### List card editions by set_id [GET]
 
 + Response 200 (application/json)
 
         {
-            "set": "Revised Edition",
-            "set_id": "3ED",
-            "editions": [
+            [
                 {
                     "name": "Dark Ritual",
                     "id": "dark-ritual",
-                    "multiverse_id": 1149
+                    "multiverse_id": 1149,
+                    "number": "",
+                    "rarity": "common",
+                    "artist": "Sandra Everingham",
+                    "artist_id": "sandra-everingham",
+                    "layout": "normal"
                 },
                 ...
             ]
         }
 
-#### Artist Collection [/artists]
+#### All artists [/artists]
 
 ##### List all artists [GET]
 
@@ -145,22 +150,14 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
         [
             {
                 "artist": "Sandra Everingham",
-                "artist_id": "sandra-everingham",
-                "editions": [
-                    {
-                        "name": "Dark Ritual",
-                        "id": "dark-ritual",
-                        "multiverse_id": 1149
-                    },
-                    ...
-                ]
+                "artist_id": "sandra-everingham"
             },
             ...
         ]
 
-#### Artist [/artists/{artist_id}]
+#### All card editions by an artist [/artists/{artist_id}]
 
-##### List all artists [GET]
+##### List card editions by artist_id [GET]
 
 + Response 200 (application/json)
 
@@ -171,7 +168,12 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
                 {
                     "name": "Dark Ritual",
                     "id": "dark-ritual",
-                    "multiverse_id": 1149
+                    "multiverse_id": 1149,
+                    "number": "",
+                    "set": "Revised Edition",
+                    "set_id": "3ED",
+                    "rarity": "common",
+                    "layout": "normal"
                 },
                 ...
             ]
