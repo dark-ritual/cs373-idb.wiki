@@ -68,5 +68,5 @@ Python is a widely used high-level progamming language that is design for code r
 <br><br>
 Since Python is the main language our app will be using to pull data and populate the database as well as the Cards/Sets/Artits pages, we have also created multiple python programs to test our SQLAlchemy models. These tests will check the integrity of the datbase as well as the functions of each model within the database. 
 <br><br>
-Full documentation, including how to get started with Python, can be found at 
+Full documentation, including how to get started with Python, can be found at        
 <a href="https://www.python.org/">https://www.python.org/</a>
