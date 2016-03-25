@@ -19,7 +19,7 @@
 
 * **Shanell Smith**
 
-    Hi! I'm Shanell Smith. Some call me Smitty, others don't. Call me whatever you want. I'm currently pursuing a Computer Science Degree and I worked on the Bootstrap, Carina deployment, and the webhosting stuff. I also work at UT as part-time at the Library Informational Services. I love cats and I can code for hours as long as I have an infinite influx of coffee, but it works best at night. 
+    Hi! I'm Shanell Smith. Some call me Smitty, others don't. Call me whatever you want. I'm currently pursuing a Computer Science Degree and I worked on the Bootstrap, Carina deployment, and the webhosting stuff. I also work at UT as part-time at the Library Informational Services. I love cats and I can code for hours as long as I have an infinite influx of coffee, but it works best at night. It has been years since I last played Magic: The Gathering but after working on this project I feel like getting back into the game and going to a few competitions. I also have a degree in Liberal Arts which helped a lot in this project!
 
 * **Stephanie Wilbur**
 
