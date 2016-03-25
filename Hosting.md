@@ -69,4 +69,9 @@ Carina is a Rackspace service that is currently in open beta. Carina is a contai
 
 ####<a name="Deploy">Deploying to the Carina cluster</a>
 1) Go to the directory that contains the application files.
+2) Run the script deploy.sh in terminal.
+3) If you are deploying to a newly created cluster, then deploy.sh will successfully deploy the application.
+4) If you are not deploying to a newly created cluster, then there may be errors when trying to deploy.
+5) If you receive ANY errors when deploying, then first `docker ps -a` and remove any files that have the cluster or application name with `docker rm -f $(process name or ID)`. Then, `docker images` and `docker rmi -f $process name or ID` to remove any images that were associated with the application.
+6) Now, your cluster should be clean and ready to re-deploy.
 
