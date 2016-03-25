@@ -1,6 +1,6 @@
 # Data: The Gathering
 
-http://dev2.darkritual.cards
+http://darkritual.cards/
 
 ### By Dark Ritual:
 * **Javier De La Garza**
