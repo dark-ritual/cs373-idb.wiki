@@ -27,13 +27,15 @@ Full documentation, including how to get started with Bootstrap, can be found at
 ###<a name="anchor">AngularJS</a>
 AngularJS is an open-source web application framework maintained by Google. This framework addresses the many challenges encountered when developing single-page applications by providing architectures such as client-side model-view-controller and model-view-viewmodel.
 <br><br>
-Our application utilizes AngularJS controllers and document object model to present dynamic content through two-way data-binding and the automatic synchronization of models and views.
+Our application will utilize AngularJS controllers and document object model to present dynamic content through two-way data-binding and the automatic synchronization of models and views.
 <br><br>
 Full documentation, including how to get started with AngularJS, can be found at <a href="https://angularjs.org/">https://angularjs.org/</a>
 <br>
 
 ###<a name="anchor">JavaScript</a>
-JavaScript is a high-level, dynamic, untyped, and interpreted programming language. Alongside HTML and CSS, JavaScript is one of the essential tools for creating a website and is supported by all modern browsers. 
+JavaScript is a high-level, dynamic, untyped, and interpreted programming language. Alongside HTML and CSS, JavaScript is one of the essential tools for creating a website and is supported by all modern browsers.
+<br><br>
+Our application will utilize custom AngularJS controllers written in JavaScript to 
 <br><br>
 Full documentation, including how to get started with JavaScript, can be found at <a href="https://www.javascript.com/">https://www.javascript.com/</a>
 
