@@ -60,7 +60,8 @@ Flask is micro web framework written in Python and based on the Werkzeug WSGI to
 <br><br>
 We use Flask in order to run our webapp in the Carina Clusters and be able to pull data programatically from the Magic: The Gathering RESTful API.
 <br><br>
-Full documentation, including how to get started with Flask, can be found at <a href="http://flask.pocoo.org/">http://flask.pocoo.org/</a>
+Full documentation, including how to get started with Flask, can be found at 
+<a href="http://flask.pocoo.org/">http://flask.pocoo.org/</a>
 <br>
 #####<a name="python">Python</a>
 Python is a widely used high-level progamming language that is design for code readability and compact code.
