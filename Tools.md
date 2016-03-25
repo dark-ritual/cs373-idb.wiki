@@ -48,16 +48,23 @@ Full documentation, including how to get started with JavaScript, can be found a
 </ul>
 <br>
 #####<a name="sqlalchemy">SQLAlchemy</a>
-
+SQLAlchemy is a Python SQL toolkit and Object Relational Mapper. This toolkit is essential for Python webapps that require SQL database integreation and management.
 <br><br>
+We use SQLAlchemy to create, manage and modify our SQL database
+ that contains the relational data for our Cards, Artists, Sets, and Card Editions.
+ <br><br>
 Full documentation, including how to get started with SQLAlchemy, can be found at <a href="http://www.sqlalchemy.org/">http://www.sqlalchemy.org/</a>
 <br>
 #####<a name="flask">Flask</a>
 Flask is micro web framework written in Python and based on the Werkzeug WSGI toolkit and Jinja2 template engine.
-
+<br><br>
+We use Flask in order to run our webapp in the Carina Clusters and be able to pull data programatically from the Magic: The Gathering RESTful API.
+<br><br>
 Full documentation, including how to get started with Flask, can be found at <a href="http://flask.pocoo.org/">http://flask.pocoo.org/</a>
 <br>
 #####<a name="python">Python</a>
-
+Python is a widely used high-level progamming language that is design for code readability and compact code.
+<br><br>
+Since Python is the main language our app will be using to pull data and populate the database as well as the Cards/Sets/Artits pages, we have also created multiple python programs to test our SQLAlchemy models. These tests will check the integrity of the datbase as well as the functions of each model within the database. 
 <br><br>
 Full documentation, including how to get started with Python, can be found at <a href="https://www.python.org/">https://www.python.org/</a>
