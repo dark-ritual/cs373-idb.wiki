@@ -40,11 +40,6 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
                         "multiverse_id": 1149,
                         "number": "",
                         "layout": "normal",
-                        "price": {
-                            "low": 0,
-                            "median": 0,
-                            "high": 0
-                        },
                         "url": "https://api.deckbrew.com/mtg/cards?multiverseid=1149",
                         "image_url": "https://image.deckbrew.com/mtg/multiverseid/1149.jpg",
                         "set_url": "https://api.deckbrew.com/mtg/sets/3ED",
@@ -91,11 +86,6 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
                     "multiverse_id": 1149,
                     "number": "",
                     "layout": "normal",
-                    "price": {
-                        "low": 0,
-                        "median": 0,
-                        "high": 0
-                    },
                     "url": "https://api.deckbrew.com/mtg/cards?multiverseid=1149",
                     "image_url": "https://image.deckbrew.com/mtg/multiverseid/1149.jpg",
                     "set_url": "https://api.deckbrew.com/mtg/sets/3ED",
