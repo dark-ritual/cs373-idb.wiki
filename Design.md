@@ -1,12 +1,12 @@
 HOST: http://api.darkritual.cards/
 
-# Data: The Gathering API
+### Data: The Gathering API
 
 Data: The Gathering is a simple API allowing players to view cards, sets, and artists.
 
-## Card Collection [/cards]
+#### Card Collection [/cards]
 
-### List All cards [GET]
+##### List All cards [GET]
 
 + Response 200 (application/json)
 
@@ -51,9 +51,9 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ...
         ]
 
-## Card [/cards/{id}]
+#### Card [/cards/{id}]
 
-### List ONE card [GET]
+##### List ONE card [GET]
 
 + Response 200 (application/json)
 
@@ -95,9 +95,9 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ]
         }
 
-## Set Collection [/sets]
+#### Set Collection [/sets]
 
-### List ALL sets [GET]
+##### List ALL sets [GET]
 
 + Response 200 (application/json)
 
@@ -117,9 +117,9 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ...
         ]
 
-## Set [/sets/{set_id}]
+#### Set [/sets/{set_id}]
 
-### List ALL sets [GET]
+##### List ALL sets [GET]
 
 + Response 200 (application/json)
 
@@ -136,9 +136,9 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ]
         }
 
-## Artist Collection [/artists]
+#### Artist Collection [/artists]
 
-### List all artists [GET]
+##### List all artists [GET]
 
 + Response 200 (application/json)
 
@@ -158,9 +158,9 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ...
         ]
 
-## Artist [/artists/{artist_id}]
+#### Artist [/artists/{artist_id}]
 
-### List all artists [GET]
+##### List all artists [GET]
 
 + Response 200 (application/json)
 
