@@ -3,9 +3,10 @@
 http://darkritual.cards/
 
 ### By Dark Ritual:
-* **Javier Enrique De la Garza Sanchez**
-*
-*
+<ul>
+<li><a href="#javier">Javier E. De la Garza Sanchez</a></li>
+<li><a href="#Tonya">Tonya "Toyota" Howard</a></li>
+</ul>
 
 
 * **Javier De La Garza**
