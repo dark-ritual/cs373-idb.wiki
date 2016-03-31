@@ -5,7 +5,7 @@ http://darkritual.cards/
 ### By Dark Ritual:
 <ul>
 <li><a href="#javier">Javier E. De la Garza Sanchez</a></li>
-<li><a href="#Tonya">Tonya "Toyota" Howard</a></li>
+<li><a href="#tonya">Tonya "Toyota" Howard</a></li>
 <li><a href="#mark">Mark Lindberg</a></li>
 <li><a href="#peter">Peter Scamman</a></li>
 <li><a href="#shanell">Shanell Smith</a></li>
