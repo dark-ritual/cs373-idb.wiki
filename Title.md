@@ -3,6 +3,11 @@
 http://darkritual.cards/
 
 ### By Dark Ritual:
+* **Javier Enrique De la Garza Sanchez**
+*
+*
+
+
 * **Javier De La Garza**
 
     I am currently a Computer Science Major at The University of Texas at Austin. My primary languages are C++ and Python (yay!) but I am eager to learn more from any language. I am from Monterrey, Mexico and I have been living in the United States for over 3 years by now. Most of my time I spend it watching videos about computers or other scientific fields (such as Chemistry, Physics, etc.). For this project I was in charge of the SQL and Bootstrap implementation for the website. It was an amazing experience to learn different technologies and understand how to connect all these tools into an efficient website. Although I am pretty new to Magic: The Gathering, I found it as a challenging project that made the team as a whole think how to tackle SQL and HTML problems.
