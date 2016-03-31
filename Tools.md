@@ -23,6 +23,12 @@ Along with using Bootstrap's grid system to make our application layout aestheti
 <br><br>
 Full documentation, including how to get started with Bootstrap, can be found at <a href="http://getbootstrap.com/">http://getbootstrap.com/</a>
 <br><br>
+######How we used it:
+<br>
+Bootstrap supplies us with a lot of tools that helped us develope a responsive website that supports multiple devices and window sizes as well as themes that includes buttons, navigation bars, and other awesome tools/asthetics. In our case, it allowed us to quickly build a responsive barebones of our website and let us concentrate on the backend while having a website to test it with. 
+<br>
+Shannel and Tonya were the main contributors to the bootstrap implementation and website design. They learned from Lynda.com (which is an amazing site) most of their skills regarding Bootstrap.
+<br><br>
 #####<a name="angular">AngularJS</a>
 AngularJS is an open-source web application framework maintained by Google. This framework addresses the many challenges encountered when developing single-page applications by providing architectures such as client-side model-view-controller and model-view-viewmodel.
 <br><br>
