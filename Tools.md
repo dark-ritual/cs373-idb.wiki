@@ -15,6 +15,7 @@ The front end of our application was designed with the goal of creating an inter
 <li><a href="#angular">AngularJS</a></li>
 <li><a href="#javascript">JavaScript</a></li>
 </ul>
+
 <br>
 #####<a name="bootstrap">Bootstrap</a>
 Bootstrap was originally created by Twitter in 2010 and has quickly become one of the most popular open-source frameworks for easily developing responsive, mobile first projects. Bootstrap includes HTML and CSS based design templates as well as optional JavaScript plugins. Along with using Bootstrap's grid system to make our application layout aesthetically pleasing, our application also utilizes Bootstrap for cross-browser, cross-platform, and cross-device compatibility.
@@ -25,6 +26,7 @@ Bootstrap supplies us with a lot of tools that helped us develope a responsive w
 <br>
 Shannel and Tonya were the main contributors to the bootstrap implementation and website design. They learned from Lynda.com (which is an amazing site) most of their skills regarding Bootstrap.
 <br><br>
+
 #####<a name="angular">AngularJS</a>
 AngularJS is an open-source web application framework maintained by Google. This framework addresses the many challenges encountered when developing single-page applications by providing architectures such as client-side model-view-controller and model-view-viewmodel.
 <br><br>
@@ -32,6 +34,7 @@ Our application will utilize AngularJS controllers and document object model to 
 <br><br>
 Full documentation, including how to get started with AngularJS, can be found at <a href="https://angularjs.org/">https://angularjs.org/</a>
 <br><br>
+
 #####<a name="javascript">JavaScript</a>
 JavaScript is a high-level, dynamic, untyped, and interpreted programming language. Alongside HTML and CSS, JavaScript is one of the essential tools for creating a website and is supported by all modern browsers.
 <br><br>
@@ -48,6 +51,7 @@ Full documentation, including how to get started with JavaScript, can be found a
 <li><a href="#flask">Flask</a></li>
 <li><a href="#python">Python</a></li>
 </ul>
+
 <br>
 #####<a name="sqlalchemy">SQLAlchemy</a>
 SQLAlchemy is a Python SQL toolkit and Object Relational Mapper. This toolkit is essential for Python webapps that require SQL database integreation and management.
@@ -58,6 +62,7 @@ We use SQLAlchemy to create, manage and modify our SQL database
  <br><br>
 Full documentation, including how to get started with SQLAlchemy, can be found at <a href="http://www.sqlalchemy.org/">http://www.sqlalchemy.org/</a>
 <br>
+
 #####<a name="flask">Flask</a>
 Flask is micro web framework written in Python and based on the Werkzeug WSGI toolkit and Jinja2 template engine.
 <br><br>
@@ -66,6 +71,7 @@ We use Flask in order to run our webapp in the Carina Clusters and be able to pu
 Full documentation, including how to get started with Flask, can be found at 
 <a href="http://flask.pocoo.org/">http://flask.pocoo.org/</a>
 <br>
+
 #####<a name="python">Python</a>
 Python is a widely used high-level progamming language that is design for code readability and compact code.
 <br><br>
