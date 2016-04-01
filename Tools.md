@@ -60,7 +60,9 @@ Full documentation, including how to get started with SQLAlchemy, can be found a
 <br>
 ######How we used it:
 We use SQLAlchemy to create, manage and modify our MySQL database that contains the relational data for our Cards, Artists, Sets, and Card Editions. Our models are currently organized as:
+<br>
 ![UML Diagram](http://yuml.me/29a74c47)
+<br>
 This graph shows how we organize the data within the database. As you can see we have the 3 models with their own private key as well as other data, but the Editions model is what connects all of the models. This is because Magic: The Gathering Card Game has multiple editions of the same card, and in order to be able to show all of the card's editions we have to uniquely identify every card edition. We also dont have an "Editions" tab because this would become redundant as the card stay the same but the artist and other low-level importance data would be the only information to change. 
 
 #####<a name="flask">Flask</a>
