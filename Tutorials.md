@@ -10,7 +10,8 @@ Here we will show how we built the website from the ground up. Think of it as a 
 </ul>
 ***
 <br>
-#####<a name="carina">Creating a Carina cluster</a>
+####<a name="carina">Carina/Docker Setup</a>
+#####Creating a Carina cluster
 1) Sign up for Carina https://app.getcarina.com/app/signup
 
 2) Log in
@@ -21,7 +22,6 @@ Here we will show how we built the website from the ground up. Think of it as a 
 
 5) Wait for cluster to reach **Active** status
 
-####<a name="carina">Carina/Docker Setup</a>
 #####Connecting to the Carina cluster
 1) On the Carina Control Panel, click the Get Access button associated with your cluster and click **Download File**
 
@@ -130,4 +130,21 @@ Here is an example:
 ```
 The <a href="http://getbootstrap.com/getting-started/">Official Bootstrap Website</a> has a ton of useful themes, examples and other resources to get started with your own website. 
 <br>
+####<a name="sql">Database and SQL</a>
+The database and SQL section in this project was the most time consuming section of the project. Most of our time we spent it figuring out how MySQL worked with Carina and how to test them locally as well as on Travis. First thing is setting up the local environment. Since we all use Ubuntu in our team we ended up having the same set-up which helped a lot during testing and I recommend your team does the same to prevent bugs from old and incompatable version. 
+#####Setting up MySQL
+You will need to download MySQL server and client by opening terminal and running the following:
+        $sudo apt-get install mysql-server
+        ...
+        $sudo apy-get install mysql-client
+        ...
+These two commands will require you to set up a password for the root user in the databases. 
 <br>
+####<a name="angularjs">Dynamic Pages with AngularJS</a>
+Our website has only one static page, which is the template in which the navigation is contained. Then we used AngularJS to load the templates for the other webpages such as Cards or a Set Instance. We had to setup a controller and other JavaScript stuff that shanell should know. So if you want to know call her and ask her. She will know.
+<br>
+####<a name="card">Self-building Card Pages</a>
+The Card, Set, and Artist instances are dynamically build when you click on one of the names. This eliminates the need to create over 1,600 unique pages for every card, artist and set. We used AngularJS for this as well. So tough luck with that sucka!
+<br>
+####<a name="restful">Creating a RESTful api</a>
+Our website also serves as a RESTful API for other websites that wish to use the MTG database for their own apps. Petah was the dude for this. So yeah. whatevs.
