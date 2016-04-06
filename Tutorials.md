@@ -10,7 +10,7 @@ Here we will show how we built the website from the ground up. Think of it as a 
 </ul>
 ***
 <br>
-####<a name="carina">Creating a Carina cluster</a>
+#####<a name="carina">Creating a Carina cluster</a>
 1) Sign up for Carina https://app.getcarina.com/app/signup
 
 2) Log in
@@ -21,8 +21,8 @@ Here we will show how we built the website from the ground up. Think of it as a 
 
 5) Wait for cluster to reach **Active** status
 
-
-####<a name="Connect">Connecting to the Carina cluster</a>
+####<a name="carina">Carina/Docker Setup</a>
+#####Connecting to the Carina cluster
 1) On the Carina Control Panel, click the Get Access button associated with your cluster and click **Download File**
 
 2) Save the zip file to a location on your computer (Example: `.../Downloads/`)
@@ -55,7 +55,7 @@ Here we will show how we built the website from the ground up. Think of it as a 
         $ .\docker.ps1
 7) Connect to your cluster and display information about it with `$ docker info` (Linux) or `$ docker.exe info` (Windows)
 
-####<a name="Install"> Installing Docker Compose</a>
+#####<a name="Install"> Installing Docker Compose</a>
 1) Mac and Windows users simply must install [Docker Toolbox](https://www.docker.com/products/docker-toolbox)
 
 2) For Linux, install your OS's [Docker Engine](https://docs.docker.com/engine/installation/)
@@ -66,7 +66,7 @@ Here we will show how we built the website from the ground up. Think of it as a 
 
 5) Test the installation with `docker-compose --version`
 
-####<a name="Deploy">Deploying to the Carina cluster</a>
+#####<a name="Deploy">Deploying to the Carina cluster</a>
 
 1) Go to the directory that contains the application files.
 
