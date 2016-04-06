@@ -1,81 +1,137 @@
 ###Tutorials
 Here we will show how we built the website from the ground up. Think of it as a tutorial as to how to create your own website just like ours!
 <ul>
-<li><a href="#front">Carina/Docker Setup</a></li>
-<li><a href="#back">Pages with Bootstrap</a></li>
-<li><a href="#back">Database and SQL</a></li>
-<li><a href="#back">Dynamic Pages with AngularJS</a></li>
-<li><a href="#back">Self-building Card Pages</a></li>
-<li><a href="#back">Creating a RESTful api</a></li>
+<li><a href="#carina">Carina/Docker Setup</a></li>
+<li><a href="#bootstrap">Pages with Bootstrap</a></li>
+<li><a href="#sql">Database and SQL</a></li>
+<li><a href="#angularjs">Dynamic Pages with AngularJS</a></li>
+<li><a href="#card">Self-building Card Pages</a></li>
+<li><a href="#restful">Creating a RESTful api</a></li>
 </ul>
 ***
+<div>
+        <br>
+        ####<a name="carina">Creating a Carina cluster</a>
+        1) Sign up for Carina https://app.getcarina.com/app/signup
+
+        2) Log in
+
+        3) On the Clusters page, click Add Cluster.
+
+        4) On the Create Cluster page, enter a name for the cluster (Example: `mycluster`)
+
+        5) Wait for cluster to reach **Active** status
+
+
+        ####<a name="Connect">Connecting to the Carina cluster</a>
+        1) On the Carina Control Panel, click the Get Access button associated with your cluster and click **Download File**
+
+        2) Save the zip file to a location on your computer (Example: `.../Downloads/`)
+
+        3) Unzip the file to `Downloads/mycluster`
+
+        4) Download the Docker 1.10.1 client into the unzipped directory ([Linux](https://get.docker.com/builds/Linux/x86_64/docker-1.10.1), [Mac](https://get.docker.com/builds/Darwin/x86_64/docker-1.10.1), [Windows](https://get.docker.com/builds/Windows/x86_64/docker-1.10.1.exe))
+
+        5) Open terminal or powershell
+
+        6) Configure the client
+
+        **Linux/OSX**
+
+                $ cd Downloads/mycluster
+                $ mkdir -p $HOME/bin
+                $ mv docker-1.10.1 $HOME/bin/docker
+                $ chmod u+x $HOME/bin/docker
+                $ export PATH=$HOME/bin:$PATH
+                $ if [ -f ~/.bash_profile ]; then echo 'export PATH=$HOME/bin:$PATH' >> $HOME/.bash_profile; fi
+                $ source docker.env
+        **Windows**
+
+                $ cd Downloads\mycluster
+                $ mkdir "$env:USERPROFILE\bin"
+                $ mv docker-1.10.1.exe "$env:USERPROFILE\bin\docker.exe"
+                $ $env:PATH += ";$env:USERPROFILE\bin"
+                $ [Environment]::SetEnvironmentVariable("PATH", $env:PATH, "User")
+                $ Set-ExecutionPolicy -Scope CurrentUser Unrestricted
+                $ .\docker.ps1
+        7) Connect to your cluster and display information about it with `$ docker info` (Linux) or `$ docker.exe info` (Windows)
+
+        ####<a name="Install"> Installing Docker Compose</a>
+        1) Mac and Windows users simply must install [Docker Toolbox](https://www.docker.com/products/docker-toolbox)
+
+        2) For Linux, install your OS's [Docker Engine](https://docs.docker.com/engine/installation/)
+
+        3) Go to the [Docker Compose repo](https://github.com/docker/compose/releases) and perform the `curl` and `chmod` commands
+
+        4) If you receive a "Permission denied" error, try running `sudo -i` first, and then `exit` after the two commands
+
+        5) Test the installation with `docker-compose --version`
+
+        ####<a name="Deploy">Deploying to the Carina cluster</a>
+
+        1) Go to the directory that contains the application files.
+
+        2) Run the script deploy.sh in terminal.
+
+        3) If you are deploying to a newly created cluster, then deploy.sh will successfully deploy the application.
+
+        4) If you are not deploying to a newly created cluster, then there may be errors when trying to deploy.
+
+        5) If you receive ANY errors when deploying, then first `docker ps -a` and remove any files that have the cluster or application name with `docker rm -f $(process name or ID)`. Then, `docker images` and `docker rmi -f $process name or ID` to remove any images that were associated with the application.
+
+        6) Now, your cluster should be clean and ready to re-deploy.
+</div>
+<div>
+        <br>
+        ####<a name="bootstrap">Pages with Bootstrap</a>
+        Bootstrap is a modular HMTL, JS, and CSS framwork created by Twitter and works great for setting up a quick project page or designing the framework of a website. It is pretty easy to setup and amazing to work with once you get the hang of it. To apply Bootstrap themes and tools to your website you need to have either the CDN snippet on your page or the bootstrap css files stored within the site. The two are described below:
+
+        #####CDN
+        For the CDN you simply add the minified Bootstrap CSS and JS, and the optional theming provided by Bootstrap at the header section of your page. 
+        ```
+        <!-- Latest compiled and minified CSS -->
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" integrity="sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7" crossorigin="anonymous">
+
+        <!-- Optional theme -->
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap-theme.min.css" integrity="sha384-fLW2N01lMqjakBkx3l/M9EahuwpSfeNvV63J5ezn3uZzapT0u7EYsXMjQV+0En5r" crossorigin="anonymous">
+
+        <!-- Latest compiled and minified JavaScript -->
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js" integrity="sha384-0mSbJDEHialfmuBBQP6A4Qrprq5OVfW37PRR3j5ELqxss1yVqOtnepnHVP9aJ7xS" crossorigin="anonymous"></script>
+        ```
+        These use the MaxCDN address which is recommended, you can use Google's, Microsoft's, or any other CND address you wish but keep in mind that they might not have the same version or get updated as quickly as the MaxCDN.
+        <br>
+        Here is an example:
+        ```
+        <!DOCTYPE html>
+        <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <meta http-equiv="X-UA-Compatible" content="IE=edge">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+            <title>Bootstrap 101 Template</title>
+
+            <!-- Bootstrap -->
+            <link href="css/bootstrap.min.css" rel="stylesheet">
+
+            <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+            <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+            <!--[if lt IE 9]>
+              <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+              <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+            <![endif]-->
+          </head>
+          <body>
+            <h1>Hello, world!</h1>
+
+            <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+            <!-- Include all compiled plugins (below), or include individual files as needed -->
+            <script src="js/bootstrap.min.js"></script>
+          </body>
+        </html>
+        ```
+        The <a href="http://getbootstrap.com/getting-started/">Official Bootstrap Website</a> has a ton of useful themes, examples and other resources to get started with your own website. 
+        <br>
+</div>
 <br>
-####<a name="Create">Creating a Carina cluster</a>
-1) Sign up for Carina https://app.getcarina.com/app/signup
-
-2) Log in
-
-3) On the Clusters page, click Add Cluster.
-
-4) On the Create Cluster page, enter a name for the cluster (Example: `mycluster`)
-
-5) Wait for cluster to reach **Active** status
-
-
-####<a name="Connect">Connecting to the Carina cluster</a>
-1) On the Carina Control Panel, click the Get Access button associated with your cluster and click **Download File**
-
-2) Save the zip file to a location on your computer (Example: `.../Downloads/`)
-
-3) Unzip the file to `Downloads/mycluster`
-
-4) Download the Docker 1.10.1 client into the unzipped directory ([Linux](https://get.docker.com/builds/Linux/x86_64/docker-1.10.1), [Mac](https://get.docker.com/builds/Darwin/x86_64/docker-1.10.1), [Windows](https://get.docker.com/builds/Windows/x86_64/docker-1.10.1.exe))
-
-5) Open terminal or powershell
-
-6) Configure the client
-
-**Linux/OSX**
-
-        $ cd Downloads/mycluster
-        $ mkdir -p $HOME/bin
-        $ mv docker-1.10.1 $HOME/bin/docker
-        $ chmod u+x $HOME/bin/docker
-        $ export PATH=$HOME/bin:$PATH
-        $ if [ -f ~/.bash_profile ]; then echo 'export PATH=$HOME/bin:$PATH' >> $HOME/.bash_profile; fi
-        $ source docker.env
-**Windows**
-
-        $ cd Downloads\mycluster
-        $ mkdir "$env:USERPROFILE\bin"
-        $ mv docker-1.10.1.exe "$env:USERPROFILE\bin\docker.exe"
-        $ $env:PATH += ";$env:USERPROFILE\bin"
-        $ [Environment]::SetEnvironmentVariable("PATH", $env:PATH, "User")
-        $ Set-ExecutionPolicy -Scope CurrentUser Unrestricted
-        $ .\docker.ps1
-7) Connect to your cluster and display information about it with `$ docker info` (Linux) or `$ docker.exe info` (Windows)
-
-####<a name="Install"> Installing Docker Compose</a>
-1) Mac and Windows users simply must install [Docker Toolbox](https://www.docker.com/products/docker-toolbox)
-
-2) For Linux, install your OS's [Docker Engine](https://docs.docker.com/engine/installation/)
-
-3) Go to the [Docker Compose repo](https://github.com/docker/compose/releases) and perform the `curl` and `chmod` commands
-
-4) If you receive a "Permission denied" error, try running `sudo -i` first, and then `exit` after the two commands
-
-5) Test the installation with `docker-compose --version`
-
-####<a name="Deploy">Deploying to the Carina cluster</a>
-
-1) Go to the directory that contains the application files.
-
-2) Run the script deploy.sh in terminal.
-
-3) If you are deploying to a newly created cluster, then deploy.sh will successfully deploy the application.
-
-4) If you are not deploying to a newly created cluster, then there may be errors when trying to deploy.
-
-5) If you receive ANY errors when deploying, then first `docker ps -a` and remove any files that have the cluster or application name with `docker rm -f $(process name or ID)`. Then, `docker images` and `docker rmi -f $process name or ID` to remove any images that were associated with the application.
-
-6) Now, your cluster should be clean and ready to re-deploy.
