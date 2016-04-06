@@ -3,5 +3,3 @@ To create a website that can be effectively and efficiently navigated to view Ma
 
 ### Use cases
 It's fairly common for a user to want to look up a card in order to read its details of play, a set in order to skim through the cards in the set, or an artist in order to view card art similar to what a player has seen before.
-
-Word count: 178
