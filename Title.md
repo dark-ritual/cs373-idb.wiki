@@ -37,4 +37,4 @@ http://darkritual.cards/
 
     Hello, I'm Stephanie. I've "wanted to be a programmer when I grew up" since I was 12 years old writing mIRC scripts. I dropped out of high school and somehow ended up making it into UT computer science as a transfer student from ACC. I've had a great time learning a bunch of computer science fundamentals, completed an internship last year, and expect to graduate in May. In my spare time, I enjoy music, playing Pump it Up (Korean DDR) at the arcade, and recently have been learning how to play Magic: the Gathering, finally.
 
-Word count: 799
+Word count: 3,659
