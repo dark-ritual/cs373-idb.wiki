@@ -129,6 +129,27 @@ Here is an example:
 </html>
 ```
 The <a href="http://getbootstrap.com/getting-started/">Official Bootstrap Website</a> has a ton of useful themes, examples and other resources to get started with your own website. 
+
+#####Local Bootstrap
+In order to have a local Bootstrap CSS you will have to download the latest CSS from <a href="http://getbootstrap.com/getting-started/#download">here</a> and add it to your site's directory and link to it as follows:
+```
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <!-- Bootstrap Stylesheet -->
+    <link rel="stylesheet" href="../static/css/bootstrap.min.css">
+    ...
+</head>
+<body>
+    ...
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script src="../static/js/jquery.min.js"></script>
+    <!-- Include all compiled plugins (below), or include individual files as needed -->
+    <script src="../static/js/bootstrap.min.js"></script>
+</body>
+```
+This should integrate the Bootstrap theming into your website and you are good to go!
 <br>
 ####<a name="sql">Database and SQL</a>
 The database and SQL section in this project was the most time consuming section of the project. Most of our time we spent it figuring out how MySQL worked with Carina and how to test them locally as well as on Travis. First thing is setting up the local environment. Since we all use Ubuntu in our team we ended up having the same set-up which helped a lot during testing and I recommend your team does the same to prevent bugs from old and incompatable version. 
