@@ -9,7 +9,7 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
 
 ## All Editions of All Cards [/cards]
 
-### List All cards [GET]
+### List ALL cards [GET]
 
 + Response 200 (application/json)
 
@@ -38,7 +38,7 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ...
         ]
 
-## All Editions of a Card [/cards/{id}]
+## All Editions of One Card [/cards/{id}]
 
 ### List ONE card by id [GET]
 
@@ -79,7 +79,7 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ]
         }
         
-## Specific Edition of a Card [/editions/{multiverseid}]
+## Specific Edition of One Card [/editions/{multiverseid}]
 
 ### List ONE card edition by multiverse_id [GET]
 
@@ -98,7 +98,7 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
         }
             
 
-## All sets [/sets]
+## All Sets [/sets]
 
 ### List ALL sets [GET]
 
@@ -112,7 +112,7 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ...
         ]
 
-## All card editions in a set [/sets/{set_id}]
+## All Card Editions in One Set [/sets/{set_id}]
 
 ### List card editions by set_id [GET]
 
@@ -137,7 +137,7 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ]
         }
 
-## All artists [/artists]
+## All Artists [/artists]
 
 ### List all artists [GET]
 
@@ -152,7 +152,7 @@ Data: The Gathering is a simple API allowing players to view cards, sets, and ar
             ...
         ]
 
-## All card editions by an artist [/artists/{artist_id}]
+## All Card Editions by One artist [/artists/{artist_id}]
 
 ### List card editions by artist_id [GET]
 
