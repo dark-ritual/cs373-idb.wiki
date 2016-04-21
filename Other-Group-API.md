@@ -1,0 +1,2 @@
+#Our Implementation
+Once the other group to whom we've been assigned has implemented their database, we plan to scrape their data and integrate it with the Google Maps JavaScript API. Their database, www.virtual-address.space, is concerned with house listings by neighborhood, city, and state. Our current plans are to display a map of the United States with info boxes on each state giving aggregate details for each state. Below the map we will likely have more in-depth information organized into tables, possibly in a navigable format.
