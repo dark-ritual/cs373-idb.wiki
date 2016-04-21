@@ -1,6 +1,8 @@
 ##### [Title](Title)
 ##### [Introduction](Introduction)
 ##### [Design](Design)
+##### [Searching](Searching)
+##### [Scraping](Scraping)
 ##### [Tools](Tools)
 ##### [Hosting](Hosting)
 ##### [Tutorials](Tutorials)
