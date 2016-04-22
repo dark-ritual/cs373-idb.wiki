@@ -167,5 +167,7 @@ Our website has only one static page, which is the template in which the navigat
 ####<a name="card">Self-building Card Pages</a>
 The Card, Set, and Artist instances are dynamically build when you click on one of the names. This eliminates the need to create over 1,600 unique pages for every card, artist and set. We used AngularJS for this as well. So tough luck with that sucka!
 <br>
-####<a name="restful">Creating a RESTful api</a>
+####<a name="restful">Creating a RESTful API</a>
 Our website also serves as a RESTful API for other websites that wish to use the MTG database for their own apps. We built the API functionality in the file `carina/app/app.py`, in the section marked `# Routes for JSON API Endpoints`. These functions describe the inner workings of which URL endings produce API responses and how. The decorator on each provides the URL interception functionality, along with which URL patterns should be intercepted. If the URL ends in a variable, it is passed in by name to the function. Flask libraries enable us to write python code that execute mysql statements under (i.e. `Card.query.all()` the hood and turn query results into JSON output (i.e. `json.dumps(cards)`). We use different serialization methods depending on whether we want just a row or a row with its inner relationship reference.
+
+It is wise to lay out the design of your API ahead of time. www.apiary.io is a useful website for this, and can be integrated with github. It has a browser based text editor that behaves in many ways like a desktop text editor, and will start with a very good example layout. Further tutorials and examples about API design and documentation are very easy to find on the web.
