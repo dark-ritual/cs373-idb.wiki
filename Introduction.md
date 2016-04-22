@@ -5,3 +5,6 @@ To create a website that can be effectively and efficiently navigated to view Ma
 It's fairly common for a user to want to look up a card in order to read its details of play, a set in order to skim through the cards in the set, or an artist in order to view card art similar to what a player has seen before.
 
 Our search functionality enables users to easily look for cards with certain features listed in their text, such as abilities or creature types. Users can explicitly see exact matches in the "AND" result table or partial matches in the "OR" result table.
+
+### PlanITPoker
+http://www.planitpoker.com/board/#/room/5d36ebf206f04d949ed0d5dcafd9b79c
