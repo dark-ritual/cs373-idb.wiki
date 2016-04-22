@@ -22,7 +22,7 @@ Bootstrap was originally created by Twitter in 2010 and has quickly become one o
 <br>
 Full documentation, including how to get started with Bootstrap, can be found at <a href="http://getbootstrap.com/">http://getbootstrap.com/</a>
 ######How we used it:
-Bootstrap supplies us with a lot of tools that helped us develope a responsive website that supports multiple devices and window sizes as well as themes that includes buttons, navigation bars, and other awesome tools/asthetics. In our case, it allowed us to quickly build a responsive barebones of our website and let us concentrate on the backend while having a website to test it with. 
+Bootstrap supplies us with a lot of tools that helped us develope a responsive website that supports multiple devices and window sizes as well as themes that includes buttons, navigation bars, and other awesome tools/asthetics. In our case, it allowed us to quickly build a responsive barebones of our website and let us concentrate on the backend while having a website to test it with.
 <br>
 Shannel and Tonya were the main contributors to the bootstrap implementation and website design. They learned from Lynda.com (which is an amazing site) most of their skills regarding Bootstrap.
 <br><br>
@@ -63,12 +63,12 @@ We use SQLAlchemy to create, manage and modify our MySQL database that contains 
 <br>
 ![UML Diagram](http://yuml.me/29a74c47)
 <br>
-This graph shows how we organize the data within the database. As you can see we have the 3 models with their own private key as well as other data, but the Editions model is what connects all of the models. This is because Magic: The Gathering Card Game has multiple editions of the same card, and in order to be able to show all of the card's editions we have to uniquely identify every card edition. We also dont have an "Editions" tab because this would become redundant as the card stay the same but the artist and other low-level importance data would be the only information to change. 
+This graph shows how we organize the data within the database. As you can see we have the 3 models with their own private key as well as other data, but the Editions model is what connects all of the models. This is because Magic: The Gathering Card Game has multiple editions of the same card, and in order to be able to show all of the card's editions we have to uniquely identify every card edition. We also dont have an "Editions" tab because this would become redundant as the card stay the same but the artist and other low-level importance data would be the only information to change.
 
 #####<a name="flask">Flask</a>
 Flask is micro web framework written in Python and based on the Werkzeug WSGI toolkit and Jinja2 template engine.
 <br>
-Full documentation, including how to get started with Flask, can be found at 
+Full documentation, including how to get started with Flask, can be found at
 <a href="http://flask.pocoo.org/">http://flask.pocoo.org/</a>
 <br>
 ######How we used it:
@@ -77,8 +77,16 @@ We use Flask in order to run our webapp in the Carina Clusters and be able to pu
 #####<a name="python">Python</a>
 Python is a widely used high-level progamming language that is design for code readability and compact code.
 <br>
-Full documentation, including how to get started with Python, can be found at        
+Full documentation, including how to get started with Python, can be found at
 <a href="https://www.python.org/">https://www.python.org/</a>
 <br>
 ######How we used it:
-Since Python is the main language our app will be using to pull data and populate the database as well as the Cards/Sets/Artits pages, we have also created multiple python programs to test our SQLAlchemy models and MySQL database. These tests will check the integrity of the database as well as the functions of each model within the database. These tests include select, create, join, and other SQL functions.
+Python is the main language our app will be using to scrape data, interact with the MySQL database, respond to API calls, and run tests on the MySQL database and the SQLAlchemy data models.
+<br><br>
+Scraping data: We will scrape Magic card data using a python script that utilizes the Deckbrew API. Each time it runs, it will use SQLAlchemy to create a fresh copy of the database and populate it with cards, editions, artists, and sets by getting all of the card and set data from Deckbrew. The actual scraping is done using 'get' from the requests module.
+<br><br>
+Database interaction: We will use the SQLAlchemy extension for Flask to create, populate, and query the database. There will be an SQLAlchemy model for each pillar of content (sets, cards, artists, editions), and the models shall describe how the database tables should be laid out and what relationships exist between them. The search functionality on the website is also implemented via SQLAlchemy and querying the database, rather than using an external search tool or using AngularJS to search the pages on the site.
+<br><br>
+API calls: We'll use Flask to route specific relative URLs (e.g. '/api/artists/<artist_id>') to use for HTTP requests. The implementation for this relies on the serialization methods within the SQLAlchemy models.
+<br><br>
+Running tests: We will have python tests that can be run directly from the website, and these tests will make sure that data is correctly inserted into, deleted from, and queried from the database while maintaining database integrity.
